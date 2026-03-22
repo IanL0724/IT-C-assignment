@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian Lee | About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hello, I'm Ian Lee</h1>
+        <div class="js-greeting">
+            <script>
+                const hour = new Date().getHours();
+                if (hour < 12) {
+                    document.write("<strong>Good morning!</strong> Welcome to my page.");
+                } else if (hour < 18) {
+                    document.write("<strong>Good afternoon!</strong> Thanks for stopping by.");
+                } else {
+                    document.write("<strong>Good evening!</strong> Hope you're having a great day.");
+                }
+            </script>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Education</h2>
+            <p>I am currently a student at <strong>Brigham Young University (BYU)</strong>, pursuing a degree in <em>Cybersecurity</em>. I am deeply passionate about learning how to protect digital assets and build secure network infrastructures.</p>
+            <p>My academic journey focuses on hands-on labs, where I explore the intricacies of systems and network security to prepare for a professional career in the tech industry.</p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <p>Before coming to BYU, I served as a <strong>mechanic and team lead in the Air Force</strong>. This experience taught me the importance of precision, leadership, and maintaining critical systems under pressure.</p>
+            <p>Currently, I am working toward becoming a <em>SOC Analyst</em>. I enjoy building home labs using tools like Wazuh and Kali Linux to simulate and analyze security threats.</p>
+        </section>
+
+        <section>
+            <h2>Interests & Projects</h2>
+            <p>Outside of security, I am very interested in <strong>Full-stack Web Development and SIEM security</strong>. I recently developed a real-time Mandarin tone learning tool using FastAPI and React, focusing on optimizing performance and user experience.</p>
+            <p>I also enjoy participating in hackathons and exploring genealogy to trace fami and ly connections through historical records.</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>Last visited on: 
+            <script>document.write(new Date().toLocaleString())</script>
+        </p>
+        <p>&copy; 2026 Ian Lee - IT&C 101 Lab</p>
+    </footer>
+</body>
+</html>
